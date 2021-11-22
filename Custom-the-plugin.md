@@ -96,4 +96,22 @@ Currently, only 3 types are availables.
 
 # Search options
 
-###
+When you select a result, the map will show the location of the result. This location will be display with a specific icon (use previous Icon URL and size to custom this.)
+
+### 1. Icon URL
+
+Full string URL from server or web site. This URL will be use to represent the point style.
+
+### 2. Icon size
+
+Custom the logo or picture size rendering. Use a dot separator for a decimal value.
+`Ex: 0.15`
+
+### 3. Max result number
+
+The maximum number of possibility the search could return.
+Use a full integer value (`ex: 3`).
+
+### 4. Proximity
+
+Use a value between 0 - 10 to search result by proximity or not. User a doc to separate decimal value.
