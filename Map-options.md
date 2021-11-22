@@ -4,7 +4,7 @@ Here, find all options about the map.
 
 ## Parameters
 
-### Default coordinates
+### Field coordinates
 
 This field allow you to set default location when the map is initialize.
 Use lon, lat coordinates format in EPSG:3857.
@@ -12,7 +12,15 @@ Use lon, lat coordinates format in EPSG:3857.
 > - Doc is use for decimal lon / lat values (6243567.56)
 > - Comma is use to separate lon and lat values (lon, lat)
 
-### Default zoom
+If you don't know how to get the coordinates : 
+
+1. open [dogeo.fr](https://app.dogeo.fr/Projection/#/point-to-coords) website
+2. Click on the map (a storen city, whatever you want to show)
+3. On the right, select EPSG:3857
+4. On the bottom, get the entire lon lat value 
+5. Paste lon/lat values to the `coordinates `field
+
+### Field zoom
 
 This field change the default map zoom level value between 1 - 20.
 
