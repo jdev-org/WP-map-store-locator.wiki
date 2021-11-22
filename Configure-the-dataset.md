@@ -30,3 +30,7 @@ To resume, a type field value is the feature field name to display.
 Each symbol field have a number. This number is usefull to link an icon with a specific type value.
 
 So, `Type1 `value will be display with the `Symbol1` icon. Same for the next `Type2 `with `Symbol2`.
+
+For the symbol, use SVG ([see example](https://raw.githubusercontent.com/jdev-org/WP-map-store-locator/master/assets/icons/embassy-orange.svg))
+
+- pict type symbol
