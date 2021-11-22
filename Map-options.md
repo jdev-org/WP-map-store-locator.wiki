@@ -24,7 +24,7 @@ If you don't know how to get the coordinates :
 
 This field change the default map zoom level value between 1 - 20.
 
-### Page URL
+### Page URL _(only with simple map)_
 
 Set full web site URL.
 
