@@ -65,4 +65,15 @@ Contact us : <a href="mailto:contact@jdev.fr">contact@jdev.fr</a>
 ```
 
 # Dataset options
+
+### 1. File URL
+
+To display some points like store or customers, you will need a file with a position for all of them.
+By default, we work with the JSON format.
+
+Find a model here after the first extension install (or click on the link under the field) :
+`mywebsite/wp-content/plugins/map-store-location/assets/data/clients.json`
+
+This file is also available [here](https://github.com/jdev-org/WP-map-store-locator/blob/master/assets/data/clients.json).
+
 # Search options
