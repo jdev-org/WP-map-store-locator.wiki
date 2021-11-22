@@ -33,4 +33,6 @@ So, `Type1 `value will be display with the `Symbol1` icon. Same for the next `Ty
 
 For the symbol, set the full string URL to get the JPEG, PNG, SVG ([see example](https://raw.githubusercontent.com/jdev-org/WP-map-store-locator/master/assets/icons/embassy-orange.svg)) icon from the web or the server.
 
+> You could use entire data SVG definition (not easy)
+
 - pict type symbol
