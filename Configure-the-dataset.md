@@ -31,6 +31,6 @@ Each symbol field have a number. This number is usefull to link an icon with a s
 
 So, `Type1 `value will be display with the `Symbol1` icon. Same for the next `Type2 `with `Symbol2`.
 
-For the symbol, use SVG ([see example](https://raw.githubusercontent.com/jdev-org/WP-map-store-locator/master/assets/icons/embassy-orange.svg))
+For the symbol, set the full string URL to get the JPEG, PNG, SVG ([see example](https://raw.githubusercontent.com/jdev-org/WP-map-store-locator/master/assets/icons/embassy-orange.svg)) icon from the web or the server.
 
 - pict type symbol
