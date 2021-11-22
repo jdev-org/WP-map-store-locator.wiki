@@ -11,8 +11,7 @@ _Example :_
 
 Set a string URL to display all the results to the map.
 
-You could use a complete SVG path (not easy).
-***
+> You could use a complete SVG path (not easy)
 
 
 ### Icon size
