@@ -26,4 +26,4 @@ To resume, a type field value is the feature field name to display.
 ### Symbol fields
 
 Each symbol field have a number. This number is usefull to link an icon with a specific type value.
-So, if a `Type1 `value will be display with the `Symbol1` icon. Same for the next `Type2 `with `Symbol2`.
+So, `Type1 `value will be display with the `Symbol1` icon. Same for the next `Type2 `with `Symbol2`.
