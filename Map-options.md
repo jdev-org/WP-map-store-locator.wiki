@@ -1,6 +1,6 @@
 Here, find all options about the map.
 
-(picture)
+- picture main map
 
 ## Parameters
 
