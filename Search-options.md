@@ -1,4 +1,4 @@
-- image search capture
+![](https://github.com/jdev-org/WP-map-store-locator/blob/master/doc/img/searchbar.png)
 
 If you need to display many points on the map (e.g customers, store), you maybe have to search them around a location.
 This is a dedicated part to set the search options correctly.
