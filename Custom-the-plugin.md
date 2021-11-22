@@ -32,7 +32,7 @@ This is the main tooltip options display when a user click onto the logo.
 
 ### 1. Title
 
-The main title like your store name.
+The main title like your store name or whatever you want.
 
 ### 2. Description
 
