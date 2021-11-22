@@ -19,6 +19,11 @@ A type value should be a attribute feature value.
 
 _Example :_
 
-> From the client.json example file, we need to display many icon according to a specific type of feature. So, the field to get the type is named code_categorie`. For rennes feature, the type value will be `CHR`.`
+> From the client.json example file, we need to display many icon according to a specific type of feature. So, the field to get the type is named code_categorie. Then, for rennes feature, the type value will be `CHR`.`
 
-So, a type field value is the feature field name to display.
+To resume, a type field value is the feature field name to display.
+
+### Symbol fields
+
+Each symbol field have a number. This number is usefull to link an icon with a specific type value.
+So, if a `Type1 `value will be display with the `Symbol1` icon. Same for the next `Type2 `with `Symbol2`.
