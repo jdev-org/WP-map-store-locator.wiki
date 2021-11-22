@@ -10,5 +10,5 @@ From this GitHub repository, find the source code and other ressources to develo
 
 https://github.com/jdev-org/WP-map-store-locator.git
 
-This plugin was develop by https://jdev.fr/.
+This plugin was developed by https://jdev.fr/ teams.
 
