@@ -38,4 +38,4 @@ For the symbol, set the full string URL to get the JPEG, PNG, SVG ([see example]
 
 > You could use entire data SVG definition (not easy)
 
-- pict type symbol
+![](https://github.com/jdev-org/WP-map-store-locator/blob/master/doc/img/type_icon.PNG)
