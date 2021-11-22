@@ -3,7 +3,10 @@ This option allow you to customize the default coordinate tooltip.
 - pict tooltip icon -
 
 ### Field Title
+A short title to identify this point like store name, company name or whatever you need.
+
 ### Field Description
+Insert a short text description about this point.
 
 ### Field Icon
 A string value to set the icon to display.
