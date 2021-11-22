@@ -7,7 +7,7 @@
 
 The plugin is now available in the left side bar (Map Store Locator name appear and is now clickable).
 
-You could now access to the plugin admin page.
+You could now access to the plugin admin page (`mywebsite/wp-admin/admin.php?page=msl_plugin`).
 
 
 # From wordpress extension page
