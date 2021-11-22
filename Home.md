@@ -6,9 +6,9 @@ This guide will explain how to use the plugin and how to use the admin section.
 
 https://wordpress.org/plugins/map-store-location/
 
-From this GitHub repository, find the source code and other ressources to develop or debug the plugin :
+* From this GitHub repository, find the source code to develop or debug:
 
-* https://github.com/jdev-org/WP-map-store-locator.git
+https://github.com/jdev-org/WP-map-store-locator.git
 
 This plugin was developed by https://jdev.fr/ teams.
 
