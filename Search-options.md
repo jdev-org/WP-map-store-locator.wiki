@@ -11,6 +11,10 @@ _Example :_
 
 Set a string URL to display all the results to the map.
 
+You could use a complete SVG path (not easy).
+***
+
+
 ### Icon size
 
 A value between 0 - 1 to change scale icon size. Use a dot for decimal value.
