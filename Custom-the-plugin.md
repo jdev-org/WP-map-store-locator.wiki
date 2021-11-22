@@ -26,6 +26,27 @@ Literally, insert the URL web site you want to display. When a user will click o
 
 `ex: https://jdev.fr`
 
-# Tooltip options
+# Tooltip and location options
+
+This is the main tooltip options display when a user click onto the logo.
+
+### 1. Title
+### 2. Description
+### 3. Logo or picture
+### 4. Picture size
+### 5. HTML infos
+
+Insert a custom HTML content to replace others infos by this.
+
+Example :
+
+`<h2>JDev</h2>`
+`This is Our building. <br><br>`
+`15 rue des Frères Tilly, 22700 Perros-Guirec.<br><br>`
+`Contact us : <a href="mailto:contact@jdev.fr">contact@jdev.fr</a>`
+`<br><br>`
+`<a HREF="https://jdev.fr" target="_blank">jdev.fr</a>`
+
+
 # Dataset options
 # Search options
