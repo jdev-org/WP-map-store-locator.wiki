@@ -9,7 +9,7 @@ _Example :_
 
 ### Icon URL
 
-Set a string URL to display all the results to the map.
+Set a string URL to display the selected result on the map.
 
 > You could use a complete SVG path (not easy)
 
