@@ -9,13 +9,16 @@ See [the default example](https://raw.githubusercontent.com/jdev-org/WP-map-stor
 
 > Points needs to be projected with the SRS [EPSG:4326](https://epsg.io/4326).
 
+To set a different icon acording to a category value, don't forget to add a `code_categorie` field. 
+
 ### Icon size
 
 A value between 0 - 1 to change scale icon size. Use a dot for decimal value.
 
 ### Types fields
+Set a specific value of the mandatory `code_categorie` field.
+This value will be catch by the plugin and each feature with this value will be display with the same icon (see symbol property).
 
-A type value should be a attribute feature value.
 
 - pict type symbol
 
@@ -23,7 +26,6 @@ _Example :_
 
 > From the client.json example file, we need to display many icon according to a specific type of feature. So, the field to get the type is named code_categorie. Then, for rennes feature, the type value will be `CHR`.`
 
-To resume, a type field value is the feature field name to display.
 
 ### Symbol fields
 
