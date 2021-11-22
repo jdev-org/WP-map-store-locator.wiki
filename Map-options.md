@@ -14,7 +14,7 @@ Use lon, lat coordinates format in EPSG:3857.
 
 If you don't know how to get the coordinates : 
 
-1. open [dogeo.fr](https://app.dogeo.fr/Projection/#/point-to-coords) website
+1. Open [dogeo.fr](https://app.dogeo.fr/Projection/#/point-to-coords) website
 2. Click on the map (a storen city, whatever you want to show)
 3. On the right, select EPSG:3857
 4. On the bottom, get the entire lon lat value 
