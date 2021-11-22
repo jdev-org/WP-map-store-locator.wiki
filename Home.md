@@ -1,4 +1,4 @@
-Welcome to the WP-map-store-locator wiki!
+**Welcome to the WP-map-store-locator wiki!**
 
 This guide will explain how to use the plugin and how to use the admin section.
 
