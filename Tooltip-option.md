@@ -33,4 +33,4 @@ _Example:_
 
 ... will show :
 
--pict html tooltip-
+- pict html tooltip-
