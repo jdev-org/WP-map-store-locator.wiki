@@ -7,9 +7,10 @@ JSON File URL from web or server to load features.
 
 See [the default example](https://raw.githubusercontent.com/jdev-org/WP-map-store-locator/master/assets/data/clients.json) to construct your own file.
 
+To set a different icon according to a specific type value, don't forget to add a `code_categorie` field for each feature (see type and symbol property). 
+
 > Points needs to be projected with the SRS [EPSG:4326](https://epsg.io/4326).
 
-To set a different icon acording to a category value, don't forget to add a `code_categorie` field. 
 
 ### Icon size
 
