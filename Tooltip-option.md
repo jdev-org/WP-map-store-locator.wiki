@@ -1,7 +1,5 @@
 This option allow you to customize the default coordinate tooltip.
 
-- pict tooltip icon -
-
 ### Field Title
 A short title to identify this point like store name, company name or whatever you need.
 
