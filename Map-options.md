@@ -27,3 +27,6 @@ This field change the default map zoom level value between 1 - 20.
 ### Page URL
 
 Set full web site URL.
+
+
+![](https://github.com/jdev-org/WP-map-store-locator/blob/master/doc/img/mapoptions.png)
