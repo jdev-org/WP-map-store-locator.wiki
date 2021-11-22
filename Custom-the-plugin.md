@@ -31,10 +31,23 @@ Literally, insert the URL web site you want to display. When a user will click o
 This is the main tooltip options display when a user click onto the logo.
 
 ### 1. Title
+
+The main title like your store name.
+
 ### 2. Description
+
+A short description of the point located.
+
 ### 3. Logo or picture
+
+Full URL (string) of the picture to display on the map location. 
+This icon will be located on the previous coordinates.
+
+`Ex: https://mywebsite/images/logo.png`
+
 ### 4. Picture size
 Custom the logo or picture size render. Use a dot separator for a decimal value.
+
 `Ex: 0.15`
 
 ### 5. HTML infos
