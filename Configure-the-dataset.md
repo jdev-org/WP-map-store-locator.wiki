@@ -7,7 +7,7 @@ JSON File URL from web or server to load features.
 
 See [the default example](https://raw.githubusercontent.com/jdev-org/WP-map-store-locator/master/assets/data/clients.json) to construct your own file.
 
-To set a different icon according to a specific type value, don't forget to add a `code_categorie` field for each feature (see type and symbol property). 
+To set a different icon according to a specific type value, don't forget to add a `code_categorie` field for each feature (see [type](https://github.com/jdev-org/WP-map-store-locator/wiki/Configure-the-dataset#types-fields) and [symbol](https://github.com/jdev-org/WP-map-store-locator/wiki/Configure-the-dataset#symbol-fields) property). 
 
 > Points needs to be projected with the SRS [EPSG:4326](https://epsg.io/4326).
 
@@ -18,7 +18,7 @@ A value between 0 - 1 to change scale icon size. Use a dot for decimal value.
 
 ### Types fields
 Set a specific value of the mandatory `code_categorie` field.
-This value will be catch by the plugin and each feature with this value will be display with the same icon (see symbol property).
+This value will be catch by the plugin and each feature with this value will be display with the same icon (see [symbol](https://github.com/jdev-org/WP-map-store-locator/wiki/Configure-the-dataset#symbol-fields) property).
 
 
 - pict type symbol
