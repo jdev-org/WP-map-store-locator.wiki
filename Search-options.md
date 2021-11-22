@@ -29,3 +29,10 @@ See [photon API](https://github.com/komoot/photon) to get more details about the
 This field describes how much the prominence of a result should still be taken into account. Sensible values go from 0.0 (ignore prominence almost completely) to 1.0 (prominence has approximately the same influence).
 
 See [photon API](https://github.com/komoot/photon) to get more details about the `location_bias_scale ` param.
+
+
+
+### Example
+
+Here, we have search `Rennes` location and found many stores !
+![](https://github.com/jdev-org/WP-map-store-locator/blob/master/doc/img/search_result.PNG)
