@@ -1,6 +1,6 @@
 Here, find all options about the map.
 
-- picture main map
+![](https://github.com/jdev-org/WP-map-store-locator/blob/master/doc/img/picto.png)
 
 ## Parameters
 
