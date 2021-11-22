@@ -26,7 +26,7 @@ This field change the default map zoom level value between 1 - 20.
 
 ### Page URL _(only with simple map)_
 
-Set full web site URL.
+Set full web site URL to user when a user click on the simple map.
 
 
 ![](https://github.com/jdev-org/WP-map-store-locator/blob/master/doc/img/mapoptions.png)
