@@ -33,4 +33,4 @@ _Example:_
 
 ... will show :
 
-- pict html tooltip-
+![](https://github.com/jdev-org/WP-map-store-locator/blob/master/doc/img/tooltip_html.png)
