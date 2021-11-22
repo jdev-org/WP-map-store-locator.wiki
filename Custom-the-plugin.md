@@ -72,8 +72,28 @@ To display some points like store or customers, you will need a file with a posi
 By default, we work with the JSON format.
 
 Find a model here after the first extension install (or click on the link under the field) :
+
 `mywebsite/wp-content/plugins/map-store-location/assets/data/clients.json`
 
 This file is also available [here](https://github.com/jdev-org/WP-map-store-locator/blob/master/assets/data/clients.json).
+### 2. Icons size
+
+Insert a value from 1 to 20 to manage all icons size.
+
+This option will apply the same size for each feature icon. By feature, you have to understand one place set in the JSON file (e.g store, building, customer, etc.).
+
+Use a dot to separate decimal value like `0.2`.
+
+### 3. Symbol and type
+
+Type and Symbole fields are usefull to represent a type value with a specific symbol.
+For example, we could represent Type1  (restaurant) with a specific Symbol1 (restaurant icon). This allow to show a second Type2 (bar) with a specific Symbol2 icon (other icon to show a bar type).
+
+Currently, only 3 types are availables.
+
+> 1. Get type value from a feature field attribute
+> 2. Use full symbol URL from your server or full web icon URL
 
 # Search options
+
+###
