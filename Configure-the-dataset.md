@@ -17,6 +17,8 @@ A value between 0 - 1 to change scale icon size. Use a dot for decimal value.
 
 A type value should be a attribute feature value.
 
+- pict type symbol
+
 _Example :_
 
 > From the client.json example file, we need to display many icon according to a specific type of feature. So, the field to get the type is named code_categorie. Then, for rennes feature, the type value will be `CHR`.`
